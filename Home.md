@@ -13,4 +13,4 @@ Welcome to the WorldRM wiki!
 
 ## 2. Install
 
-Read the README file for install.
+Read the [README file](https://github.com/regismeyssonnier/WorldRM#readme) for install.
