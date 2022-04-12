@@ -1,13 +1,16 @@
 Welcome to the WorldRM wiki!
 
+## 1. Commands
 
-Clic on the left button to shoot
+    Clic on the left button to shoot
 
-Z to go forward
+    Z to go forward
 
-S to go backward
+    S to go backward
 
-A and E to get up and get down
+    A and E to get up and get down
 
 
-read the README file for install
+## 2. Install
+
+Read the README file for install.
